@@ -1,0 +1,6 @@
+{
+  "name": "Zivo AI Search",
+  "description": "Zivo AI Search - An advanced AI-powered search engine with Google-like overviews and immersive chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
